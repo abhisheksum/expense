@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Expense Tracker</h1>
+
+        <div class="summary">
+            <h2>Total Expense</h2>
+            <h1 id="total">₹0</h1>
+        </div>
+
+        <div class="form">
+
+            <input type="text" id="title" placeholder="Expense Name">
+
+            <input type="number" id="amount" placeholder="Amount">
+
+            <select id="category">
+                <option>Food</option>
+                <option>Travel</option>
+                <option>Shopping</option>
+                <option>Education</option>
+                <option>Entertainment</option>
+                <option>Others</option>
+            </select>
+
+            <input type="date" id="date">
+
+            <button onclick="addExpense()">Add Expense</button>
+
+        </div>
+
+        <input type="text" id="search" placeholder="Search Expense..." onkeyup="searchExpense()">
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>Name</th>
+                    <th>Amount</th>
+                    <th>Category</th>
+                    <th>Date</th>
+                    <th>Delete</th>
+                </tr>
+
+            </thead>
+
+            <tbody id="expenseList">
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
